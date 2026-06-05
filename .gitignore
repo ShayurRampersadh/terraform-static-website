@@ -1,0 +1,29 @@
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Terraform plan output
+*.tfplan
+
+# Crash logs
+crash.log
+
+# Override files (can contain sensitive data)
+override.tf
+override.tf.json
+*.tfvars
+*.tfvars.json
+!terraform.tfvars.example
+
+# Sensitive directories
+.terraform/
+
+# IDE/editor folders
+.vscode/
+.idea/
+*.swp
+*.bak
+
+# OS generated files
+.DS_Store
+Thumbs.db
